@@ -1,0 +1,33 @@
+FRESHBITE – ONLINE FOOD ORDERING
+Internship Task: WD-EC-001 | Student Code: DAS-EC-001
+
+Objective
+FreshBite is a responsive frontend food-ordering web application designed to simulate a real-world restaurant discovery and online ordering experience. The application allows users to browse restaurants, explore food items, manage a shopping cart and complete a simulated checkout.
+
+Technologies Used
+• HTML5 for semantic page structure
+• CSS3 for responsive layouts, animations, cards and mobile design
+• Vanilla JavaScript for application logic and UI interaction
+• localStorage for simulated cart and order persistence
+• Google Fonts for typography
+
+Key Features
+• Restaurant listing with cuisine filters
+• Food categories and searchable menu
+• Dietary filters: Vegetarian, Non-Veg and Vegan
+• Product details including description, ingredients and nutrition
+• Add-to-cart and quantity adjustment
+• Automatic subtotal, delivery fee and total calculation
+• Checkout with address, delivery time and simulated payment methods
+• Order confirmation and order history
+• Contact form validation and feedback notifications
+• Responsive desktop/tablet/mobile design
+
+Learning Outcomes
+This project improved practical knowledge of DOM manipulation, JavaScript arrays/objects, event handling, localStorage, responsive CSS, form validation and frontend component organization. It also provided experience in designing an e-commerce style user journey from discovery through checkout.
+
+Challenges & Solutions
+The main challenge was managing cart state across multiple UI sections. This was solved by keeping cart data in a JavaScript array and synchronizing it with localStorage. Responsive behavior was handled with CSS grid, flexbox and media queries. Since no backend/database was required, authentication and payment are intentionally simulated.
+
+Conclusion
+FreshBite demonstrates a complete, responsive food-ordering frontend with the core requirements of the internship task. The modular JavaScript structure makes it easy to extend later with a backend, real authentication, payment gateway and live delivery tracking.
